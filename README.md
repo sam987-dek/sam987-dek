@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://samarth-portfolio-tau-three.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0E7C86&center=true&vCenter=true&width=620&lines=Full-stack+developer+%C2%B7+React+%C2%B7+Node.js+%C2%B7+TypeScript;Building+an+AI+copilot+that+acts+safely;GSSoC+2026+contributor+%C2%B7+aiming+for+GSoC+2027" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0E7C86&center=true&vCenter=true&width=620&lines=Full-stack+developer+%C2%B7+React+%C2%B7+Node.js+%C2%B7+TypeScript;Building+an+AI+copilot+that+acts+safely;GSSoC+2026+contributor+" alt="Typing intro" />
   </a>
 </p>
 
